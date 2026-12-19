@@ -211,7 +211,7 @@
 		<div class="inner">
 			<div>
 				<h4>Privacy Policy</h4>
-				<p>© 2025 Cussert Innovations Private Limited</p>
+				<p>© <span id="year">2026</span> Cussert Innovations Private Limited</p>
 			</div>
 			<div class="links">
 				<a href="/cussert/privacy-policy">Privacy Policy</a>
@@ -229,5 +229,9 @@
 			</div>
 		</div>
 	</footer>
+
+	<script>
+		document.getElementById('year').textContent = new Date().getFullYear();
+	</script>
 </body>
 </html>
